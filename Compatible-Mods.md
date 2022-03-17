@@ -13,3 +13,5 @@ The mods below work without issues on Mod Docker for me and other users.
 | DDMMP | (Alpha) 1.0.0 |
 | Sayori Says No To Suicide! | (Alpha) 1.0.0 |
 | Sayori Gets A Burger | (Alpha SE) 1.0.1 |
+| Exit Music: Redux | (Alpha) 1.0.1 |
+| Project Outsider | (Alpha) 1.0.1 |
