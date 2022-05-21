@@ -1,23 +1,36 @@
 The mods below work without issues on Mod Docker for me and other users.
 
-#### Legend
-* (Alpha) - Alpha Version of Mod Docker
-* (Alpha SE) - Alpha Version of Mod Docker: SE Edition [Ren'Py 6 Build]
+## Table of Contents
+* [Mod Docker (Alpha) Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods/_edit#alpha-compatible-mods-renpy-7-and-6-mods)
+* [Mod Docker (Alpha SE) Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods/_edit#alpha-se-compatible-mods-renpy-6-mods)
+
+### Legend
 * [R7] - Ren'Py 7 Mod
 * [R6] - Ren'Py 6 Mod
 * \* - Read notes for further information
 
 ***
-
-| Mod Name    | Compatible With Mod Docker Version | Notes
+### Alpha Compatible Mods (Ren'Py 7 and 6 mods)
+| Mod Name    | Compatible With Version | Notes
 | ----------- | ----------- | ----------- |
-| A Date With Yuri 1.0 (ADWY) [R7] | (Alpha) 1.0.0-1.0.4 | N/A |
-| Base Game (DDLC) [R6] | (Alpha) 1.0.0-1.0.4, (Alpha SE) 1.0.1-1.0.4 | N/A |
-| Doki Doki Comedy Club 2 (DDCC 2) [R6] | (Alpha) 1.0.0-1.0.4, (Alpha SE) 1.0.1-1.0.4 | N/A |
-| DDMMP [R6] | (Alpha) 1.0.0-1.0.4, (Alpha SE) 1.0.1-1.0.4 | N/A |
-| Exit Music: Redux (EMR) [R7] | (Alpha) 1.0.1-1.0.4 | N/A |
-| How to Make a DDLC Mod (HTMADDLCM) [R6] | (Alpha) 1.0.4, (Alpha SE) 1.0.4 | N/A |
-| Monika After Story (MAS) | (Alpha) 1.0.2, 1.0.4*, (Alpha SE) 1.0.2, 1.0.4* | The MAS updater has not been tested with Mod Docker as of late. Update at your own risk. |
-| Project Outsider [R7?] | (Alpha) 1.0.1-1.0.4 | N/A |
-| Sayori Says No To Suicide! (SSNTS) [R6] | (Alpha) 1.0.0-1.0.4, (Alpha SE) 1.0.1-1.0.4 | N/A |
-| Sayori Gets A Burger (SGAB) [R6] | (Alpha SE) 1.0.1-1.0.4 | N/A |
+| A Date With Yuri 1.0 (ADWY) [R7] | 1.0.0-1.0.4 | N/A |
+| Base Game (DDLC) [R6] | 1.0.1-1.0.4 | N/A |
+| Doki Doki Comedy Club 2 (DDCC 2) [R6] | 1.0.0-1.0.4 | N/A |
+| DDMMP [R6] | 1.0.0-1.0.4 | N/A |
+| Exit Music: Redux (EMR) [R7] | 1.0.1-1.0.4 | N/A |
+| How to Make a DDLC Mod (HTMADDLCM) [R6] | 1.0.4 | N/A |
+| Monika After Story (MAS) [R6] | 1.0.2, 1.0.4* | The MAS updater has not been tested with Mod Docker. Update at your own risk. |
+| Project Outsider [R7?] | 1.0.1-1.0.4 | N/A |
+| Sayori Says No To Suicide! (SSNTS) [R6] | 1.0.0-1.0.4 | N/A |
+
+***
+### Alpha SE Compatible Mods (Ren'Py 6 mods)
+| Mod Name    | Compatible With Version | Notes
+| ----------- | ----------- | ----------- |
+| Base Game (DDLC) | 1.0.1-1.0.4 | N/A |
+| Doki Doki Comedy Club 2 (DDCC 2) | 1.0.1-1.0.4 | N/A |
+| DDMMP | 1.0.1-1.0.4 | N/A |
+| How to Make a DDLC Mod (HTMADDLCM) | 1.0.4 | N/A |
+| Monika After Story (MAS) | 1.0.2, 1.0.4* | The MAS updater has not been tested with Mod Docker. Update at your own risk. |
+| Sayori Says No To Suicide! (SSNTS) | 1.0.1-1.0.4 | N/A |
+| Sayori Gets A Burger (SGAB) | 1.0.1-1.0.4 | N/A |
