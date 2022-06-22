@@ -13,24 +13,24 @@ The mods below work without issues on Mod Docker for me and other users. To repo
 ### Alpha Compatible Mods (Ren'Py 7 and 6 mods)
 | Mod Name    | Compatible With Version | Notes
 | ----------- | ----------- | ----------- |
-| A Date With Yuri 1.0 (ADWY) [R7] | 1.0.0-1.0.4 | N/A |
-| Base Game (DDLC) [R6] | 1.0.1-1.0.4 | N/A |
-| Doki Doki Comedy Club 2 (DDCC 2) [R6] | 1.0.0-1.0.4 | N/A |
-| DDMMP [R6] | 1.0.0-1.0.4 | N/A |
-| Exit Music: Redux (EMR) [R7] | 1.0.1-1.0.4 | N/A |
-| How to Make a DDLC Mod (HTMADDLCM) [R6] | 1.0.4 | N/A |
-| Monika After Story (MAS) [R6] | 1.0.2, 1.0.4* | The MAS updater has not been tested with Mod Docker. Update at your own risk. |
-| Project Outsider [R7?] | 1.0.1-1.0.4 | N/A |
-| Sayori Says No To Suicide! (SSNTS) [R6] | 1.0.0-1.0.4 | N/A |
+| A Date With Yuri 1.0 (ADWY) [R7] | 1.0.0 - Latest | N/A |
+| Base Game (DDLC) [R6] | 1.0.1 - Latest | N/A |
+| Doki Doki Comedy Club 2 (DDCC 2) [R6] | 1.0.0 - Latest | N/A |
+| DDMMP [R6] | 1.0.0 - Latest | N/A |
+| Exit Music: Redux (EMR) [R7] | 1.0.1 - Latest | N/A |
+| How to Make a DDLC Mod (HTMADDLCM) [R6] | 1.0.4 - Latest | N/A |
+| Monika After Story (MAS) [R6] | 1.0.2, 1.0.4 - Latest* | The MAS updater has not been tested with Mod Docker. Update MAS at your own risk. |
+| Project Outsider [R7?] | 1.0.1 - Latest | N/A |
+| Sayori Says No To Suicide! (SSNTS) [R6] | 1.0.0 - Latest | N/A |
 
 ***
 ### Alpha SE Compatible Mods (Ren'Py 6 mods)
 | Mod Name    | Compatible With Version | Notes
 | ----------- | ----------- | ----------- |
-| Base Game (DDLC) | 1.0.1-1.0.4 | N/A |
-| Doki Doki Comedy Club 2 (DDCC 2) | 1.0.1-1.0.4 | N/A |
-| DDMMP | 1.0.1-1.0.4 | N/A |
-| How to Make a DDLC Mod (HTMADDLCM) | 1.0.4 | N/A |
-| Monika After Story (MAS) | 1.0.2, 1.0.4* | The MAS updater has not been tested with Mod Docker. Update at your own risk. |
-| Sayori Says No To Suicide! (SSNTS) | 1.0.1-1.0.4 | N/A |
-| Sayori Gets A Burger (SGAB) | 1.0.1-1.0.4 | N/A |
+| Base Game (DDLC) | 1.0.1 - Latest | N/A |
+| Doki Doki Comedy Club 2 (DDCC 2) | 1.0.1 - Latest | N/A |
+| DDMMP | 1.0.1 - Latest | N/A |
+| How to Make a DDLC Mod (HTMADDLCM) | 1.0.4 - Latest | N/A |
+| Monika After Story (MAS) | 1.0.2, 1.0.4 - Latest* | The MAS updater has not been tested with Mod Docker. Update MAS at your own risk. |
+| Sayori Says No To Suicide! (SSNTS) | 1.0.1 - Latest | N/A |
+| Sayori Gets A Burger (SGAB) | 1.0.1 - Latest | N/A |
