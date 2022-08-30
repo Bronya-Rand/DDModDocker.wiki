@@ -11,7 +11,7 @@ The mods below work without issues on Mod Docker for me and other users. To repo
 * \* - Read notes for further information
 
 ***
-### Alpha Ren'Py 8 Compatible Mods (DDMM 8 Only)
+### Alpha Ren'Py 8 Compatible Mods (DDMD 8 Only)
 | Mod Name    | Compatible With Version | Notes
 | ----------- | ----------- | ----------- |
 | Wintermute | 1.0.6 - Latest | N/A |
