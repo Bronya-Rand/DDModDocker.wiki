@@ -2,8 +2,8 @@ The mods below work without issues on Mod Docker for me and other users. To repo
 
 ## Table of Contents
 * [Mod Docker (Alpha) Ren'Py 8 Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods#alpha-renpy-8-compatible-mods-ddmm-8-only)
-* [Mod Docker (Alpha) Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods/_edit#alpha-compatible-mods-renpy-7-and-6-mods)
-* [Mod Docker (Alpha SE) Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods/_edit#alpha-se-compatible-mods-renpy-6-mods)
+* [Mod Docker (Alpha) Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods#alpha-compatible-mods-renpy-7-and-6-mods)
+* [Mod Docker (Alpha SE) Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods#alpha-se-compatible-mods-renpy-6-mods)
 
 ### Legend
 * [R7] - Ren'Py 7 Mod
