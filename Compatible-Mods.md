@@ -1,4 +1,4 @@
-The mods below work without issues on Mod Docker for me and other users. To report a working mod with Mod Docker, please do so in this form [here](https://docs.google.com/forms/d/e/1FAIpQLSflrNfAf3vbBcpafv-3CEqszlGb8-P90IZAvloKVhiO10JzTQ/viewform)!
+The list below contains an incomplete list of mods that work on Mod Docker.
 
 ## Table of Contents
 * [Mod Docker (Alpha) Ren'Py 8 Compatible Mods](https://github.com/GanstaKingofSA/DDModDocker/wiki/Compatible-Mods#alpha-renpy-8-compatible-mods-ddmm-8-only)
